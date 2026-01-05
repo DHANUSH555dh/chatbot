@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+models/
+chats.db
+node_modules/
+npm-debug.log
+.DS_Store

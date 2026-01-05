@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Review Sentiment Analyzer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header Section -->
+    <div class="header">
+      <div class="header-icon">💬</div>
+      <h1>Customer Sentiment Analyzer</h1>
+      <p class="subtitle">Share your experience and get instant feedback</p>
+    </div>
+
+    <!-- Review Form -->
+    <form id="review-form">
+      <div class="input-group">
+        <label for="review-input">Your Review</label>
+        <textarea 
+          id="review-input" 
+          placeholder="Tell us about your experience... How was our service? What did you love or what could we improve?" 
+          required
+        ></textarea>
+      </div>
+      <button type="submit">
+        <span class="btn-icon">🔍</span>
+        Analyze My Review
+      </button>
+    </form>
+
+    <!-- Results Section -->
+    <div id="result" class="hidden">
+      <div class="result-header">
+        <span class="result-icon">📊</span>
+        <h2>Analysis Results</h2>
+      </div>
+      
+      <div class="result-item">
+        <strong>📝 Your Review</strong>
+        <span id="display-review"></span>
+      </div>
+      
+      <div class="result-item">
+        <strong>🎯 Detected Sentiment</strong>
+        <span id="display-sentiment"></span>
+      </div>
+      
+      <div class="result-item reply-box">
+        <strong>🤖 Our Response</strong>
+        <span id="display-reply"></span>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+      Made with <span class="footer-icon">❤️</span> for better customer experiences
+    </div>
+  </div>
+  <!-- Socket.IO client (served automatically by Flask-SocketIO) -->
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

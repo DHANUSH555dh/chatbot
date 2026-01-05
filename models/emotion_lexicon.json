@@ -1,0 +1,51 @@
+{
+  "joy": [
+    "love",
+    "delight",
+    "happy",
+    "joy",
+    "wonderful",
+    "pleas",
+    "amazin",
+    "great",
+    "fantastic",
+    "awesome",
+    "delighted",
+    "pleased"
+  ],
+  "anger": [
+    "hate",
+    "angry",
+    "furious",
+    "annoy",
+    "disappoint",
+    "terrible",
+    "worst",
+    "rude",
+    "outrage"
+  ],
+  "sadness": [
+    "sad",
+    "unhappy",
+    "depress",
+    "upset",
+    "sorrow",
+    "disappoint",
+    "regret"
+  ],
+  "fear": [
+    "scared",
+    "afraid",
+    "fear",
+    "worri",
+    "nervous",
+    "unsafe"
+  ],
+  "surprise": [
+    "surpris",
+    "shocked",
+    "unexpected",
+    "astound"
+  ],
+  "neutral": []
+}
